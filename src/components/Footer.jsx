@@ -1,5 +1,6 @@
 import { Link } from 'react-router-dom'
 import footerArtwork from '../assets/d6b142d04c2ff9cc43616cedcc785a62.jpg'
+import developerPortrait from '../assets/WhatsApp_Image_2026-11-30_at_3.22.48_PM-removebg-preview.png'
 import './Footer.css'
 
 const socialLinks = [
@@ -42,7 +43,7 @@ const Footer = () => {
         <div className="site-footer-grid">
           <div className="site-footer-brand">
             <Link className="site-footer-logo" to="/main" aria-label="Sheryovic Games home">
-              <img className="site-footer-logo-icon" src="/src/assets/WhatsApp_Image_2026-11-30_at_3.22.48_PM-removebg-preview.png" alt="" />
+              <img className="site-footer-logo-icon" src={developerPortrait} alt="" />
               <span>SHERYOVIC<span className="site-footer-logo-sub">GAMES</span></span>
             </Link>
           </div>

@@ -2,6 +2,7 @@ import { useEffect } from 'react'
 import { Link } from 'react-router-dom'
 import Navbar from '../components/Navbar'
 import Footer from '../components/Footer'
+import developerPortrait from '../assets/WhatsApp_Image_2026-11-30_at_3.22.48_PM-removebg-preview.png'
 import { games } from '../data/games'
 import './DeveloperProfile.css'
 
@@ -81,7 +82,7 @@ const DeveloperProfile = () => {
                 <div className="developer-portrait-grid" aria-hidden="true" />
                 <img
                   className="developer-portrait"
-                  src="/src/assets/WhatsApp_Image_2026-11-30_at_3.22.48_PM-removebg-preview.png"
+                  src={developerPortrait}
                   alt="Pixel art portrait of Mostafa El Nowishi"
                   fetchPriority="high"
                 />
