@@ -1,0 +1,104 @@
+.game-details-page {
+  min-height: 100vh;
+  color: #eefcf1;
+  background: #070b08;
+}
+
+.game-details-container {
+  width: min(1120px, calc(100% - 3rem));
+  margin: 0 auto;
+  padding: clamp(3rem, 8vw, 6rem) 0;
+}
+
+.game-details-back {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.7rem;
+  margin-bottom: 2rem;
+  color: #00ff41;
+  font-family: "bit", sans-serif;
+  text-decoration: none;
+  text-transform: uppercase;
+}
+
+.game-details-back:hover {
+  color: #00ffff;
+}
+
+.game-details-card {
+  display: grid;
+  grid-template-columns: minmax(0, 1.2fr) minmax(280px, 0.8fr);
+  overflow: hidden;
+  border: 1px solid rgba(0, 255, 65, 0.45);
+  background: rgba(5, 13, 8, 0.92);
+  box-shadow: 8px 8px 0 rgba(0, 91, 20, 0.7);
+}
+
+.game-details-playable {
+  display: block;
+}
+
+.game-details-playable-content {
+  padding: clamp(1.25rem, 3vw, 2.5rem);
+}
+
+.game-details-image {
+  min-height: 420px;
+  border-right: 1px solid rgba(0, 255, 65, 0.35);
+}
+
+.game-details-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  image-rendering: pixelated;
+}
+
+.game-details-content {
+  display: flex;
+  justify-content: center;
+  flex-direction: column;
+  padding: clamp(1.5rem, 5vw, 3.5rem);
+}
+
+.game-details-genre {
+  color: #00ff41;
+  font-family: "bit", sans-serif;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+}
+
+.game-details-content h1 {
+  margin: 0.7rem 0 1.2rem;
+  font-family: "bit", sans-serif;
+  font-size: clamp(2rem, 6vw, 4.5rem);
+}
+
+.game-details-content > p:not(.game-details-genre) {
+  color: #b6c7ba;
+  line-height: 1.8;
+}
+
+.game-details-status {
+  margin-top: 1.5rem;
+  color: #00ffff;
+  font-family: "bit", sans-serif;
+  font-size: 0.75rem;
+  letter-spacing: 0.1em;
+}
+
+@media (max-width: 760px) {
+  .game-details-container {
+    width: min(100% - 2rem, 1120px);
+  }
+
+  .game-details-card {
+    grid-template-columns: 1fr;
+  }
+
+  .game-details-image {
+    min-height: 260px;
+    border-right: 0;
+    border-bottom: 1px solid rgba(0, 255, 65, 0.35);
+  }
+}

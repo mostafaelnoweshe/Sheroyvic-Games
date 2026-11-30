@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 420">
+  <defs>
+    <linearGradient id="bg" x2="1" y2="1">
+      <stop stop-color="#07110c"/>
+      <stop offset="1" stop-color="#03080d"/>
+    </linearGradient>
+    <filter id="glow">
+      <feGaussianBlur stdDeviation="7" result="blur"/>
+      <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+  <rect width="640" height="420" fill="url(#bg)"/>
+  <path d="M320 35v350" stroke="#00d9ff" stroke-dasharray="12 16" stroke-opacity=".45" stroke-width="4"/>
+  <rect x="208" y="52" width="224" height="22" rx="4" fill="#ff4f8b" filter="url(#glow)"/>
+  <rect x="138" y="346" width="224" height="22" rx="4" fill="#00ff75" filter="url(#glow)"/>
+  <circle cx="388" cy="199" r="13" fill="#00ffff" filter="url(#glow)"/>
+  <text x="320" y="230" fill="#effff5" font-family="Arial,sans-serif" font-size="54" font-weight="700" text-anchor="middle" opacity=".8">PONG</text>
+</svg>

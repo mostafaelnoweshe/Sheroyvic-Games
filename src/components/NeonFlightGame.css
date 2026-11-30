@@ -1,0 +1,126 @@
+.neon-flight-game {
+  width: 100%;
+  margin-top: 2rem;
+  font-family: "bit", sans-serif;
+}
+
+.neon-flight-hud {
+  display: flex;
+  justify-content: space-between;
+  gap: 1rem;
+  margin-bottom: 0.75rem;
+  color: #aebdb2;
+  font-size: 0.75rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.neon-flight-hud p {
+  margin: 0;
+}
+
+.neon-flight-hud strong {
+  margin-left: 0.4rem;
+  color: #00ff75;
+  font-family: 'Times New Roman', Times, serif;
+}
+
+.neon-flight-board {
+  position: relative;
+  overflow: hidden;
+  border: 1px solid rgba(0, 255, 117, 0.58);
+  background: #050b09;
+  box-shadow: 0 0 28px rgba(0, 255, 117, 0.12), 5px 5px 0 rgba(0, 91, 20, 0.7);
+}
+
+.neon-flight-canvas {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 5 / 3;
+  cursor: pointer;
+  touch-action: none;
+}
+
+.neon-flight-overlay {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+  gap: 0.7rem;
+  padding: 1rem;
+  color: #effff5;
+  background: rgba(3, 10, 7, 0.72);
+  text-align: center;
+  pointer-events: none;
+}
+
+.neon-flight-overlay strong {
+  color: #00ff75;
+  font-size: clamp(1rem, 3vw, 1.65rem);
+  text-shadow: 0 0 16px rgba(0, 255, 117, 0.5);
+}
+
+.neon-flight-overlay span {
+  color: #b6c7ba;
+  font-family: "MyFont", sans-serif;
+  font-size: clamp(0.8rem, 2vw, 1rem);
+}
+
+.neon-flight-actions {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  margin-top: 1.25rem;
+}
+
+.neon-flight-actions button {
+  min-height: 44px;
+  padding: 0.7rem 1rem;
+  border: 1px solid #00ff75;
+  color: #051009;
+  background: #00ff75;
+  font: inherit;
+  font-size: 0.7rem;
+  text-transform: uppercase;
+  cursor: pointer;
+}
+
+.neon-flight-actions button:hover {
+  border-color: #00ffff;
+  color: #00ffff;
+  background: #07110c;
+}
+
+.neon-flight-actions button:focus-visible {
+  outline: 2px solid #00ffff;
+  outline-offset: 3px;
+}
+
+.neon-flight-actions p {
+  margin: 0;
+  color: #aebdb2;
+  font-family: "MyFont", sans-serif;
+  font-size: 0.95rem;
+  text-align: right;
+}
+
+@media (max-width: 560px) {
+  .neon-flight-actions {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .neon-flight-actions p {
+    text-align: left;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .neon-flight-actions button {
+    transition: none;
+  }
+}

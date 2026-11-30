@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450">
+  <defs>
+    <linearGradient id="background" x2="0" y2="1">
+      <stop stop-color="#10241a"/>
+      <stop offset="1" stop-color="#030806"/>
+    </linearGradient>
+    <filter id="glow">
+      <feGaussianBlur stdDeviation="7" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+  <rect width="800" height="450" fill="url(#background)"/>
+  <path d="M0 360h800M0 400h800M80 0v450M160 0v450M240 0v450M320 0v450M400 0v450M480 0v450M560 0v450M640 0v450M720 0v450" stroke="#00ff75" stroke-opacity=".08"/>
+  <g stroke="#07110c" stroke-width="5">
+    <path fill="#ff4f8b" d="M105 85h108v32H105zM225 85h108v32H225zM345 85h108v32H345zM465 85h108v32H465zM585 85h108v32H585z"/>
+    <path fill="#ff984f" d="M165 128h108v32H165zM285 128h108v32H285zM405 128h108v32H405zM525 128h108v32H525z"/>
+    <path fill="#ffe45c" d="M105 171h108v32H105zM225 171h108v32H225zM345 171h108v32H345zM465 171h108v32H465zM585 171h108v32H585z"/>
+  </g>
+  <circle cx="405" cy="270" r="13" fill="#d7fff1" filter="url(#glow)"/>
+  <path d="M330 355h140v17H330z" fill="#00ff75" filter="url(#glow)"/>
+  <text x="400" y="425" fill="#d7fff1" font-family="monospace" font-size="26" font-weight="bold" letter-spacing="8" text-anchor="middle">BREAKOUT</text>
+</svg>

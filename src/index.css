@@ -1,0 +1,60 @@
+@import "tailwindcss";
+
+*{
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+  user-select: none;
+  -webkit-user-select: none;
+  -moz-user-select: none;
+  -ms-user-select: none;
+}
+
+body, * {
+    cursor: none !important; /* ده هيخفي الماوس الأصلي تماماً */
+}
+body, a, button {
+  cursor: none !important; /* إخفاء ماوس الويندوز العادي */
+}
+
+/* عشان ألوان السهم الوردي واللبني تتداخل بشكل مضيء */
+.mix-blend-screen {
+  mix-blend-mode: screen;
+}
+html, body {
+  cursor: url("/Circuit (normal select) .ani"), auto;
+}
+
+@font-face {
+  font-family: "MyFont";
+  src: url("/fonts/zig_____.ttf") format("truetype");
+}
+@font-face {
+  font-family: "thefont";
+  src: url("/fonts/Everyday Motion Demo.ttf") format("truetype");
+}
+@font-face {
+  font-family: "allfont";
+  src: url("/fonts/JustineSignature.otf") format("opentype");
+}
+@font-face {
+  font-family: "beatfont";
+  src: url("/fonts/never.ttf") format("truetype");
+}
+@font-face {
+  font-family: "bestfont";
+  src: url("/fonts/SamanthaBrandonAestheticCalligraphy- .otf") format("opentype");
+}
+@font-face {
+  font-family: "mainfont";
+  src: url("/fonts/Sydney Signature.otf") format("opentype");
+}
+@font-face {
+  font-family: "normalfont";
+  src: url("/fonts/gomarice_no_continue.ttf") format("truetype");
+}
+@font-face {
+  font-family: "bit";
+  src: url("/fonts/Groovy Pixel Demo.ttf") format("truetype");
+}
+

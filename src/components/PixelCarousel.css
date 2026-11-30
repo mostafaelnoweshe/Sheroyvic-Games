@@ -1,0 +1,248 @@
+.pixel-carousel-section {
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
+  padding: clamp(4rem, 8vw, 7rem) 1.5rem;
+  border-top: 1px solid rgba(0, 255, 65, 0.22);
+  background:
+    radial-gradient(ellipse at 50% 35%, rgba(0, 255, 65, 0.08), transparent 58%),
+    #070b08;
+}
+
+.pixel-carousel-section::before {
+  position: absolute;
+  z-index: -1;
+  inset: 0;
+  content: "";
+  background-image:
+    linear-gradient(rgba(0, 255, 65, 0.035) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(0, 255, 65, 0.035) 1px, transparent 1px);
+  background-size: 40px 40px;
+  mask-image: linear-gradient(transparent, #000 18%, #000 82%, transparent);
+  pointer-events: none;
+}
+
+.pixel-carousel-heading {
+  width: min(1050px, 100%);
+  margin: 0 auto 2rem;
+  text-align: center;
+}
+
+.pixel-carousel-kicker {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.65rem;
+  margin-bottom: 0.75rem;
+  color: #91a99a;
+  font-family: "bit", sans-serif;
+  font-size: 0.7rem;
+  letter-spacing: 0.15em;
+  text-transform: uppercase;
+}
+
+.pixel-carousel-kicker span {
+  width: 7px;
+  height: 7px;
+  background: #00ff41;
+  box-shadow: 0 0 10px rgba(0, 255, 65, 0.8);
+}
+
+.pixel-carousel-heading h2 {
+  color: #d7ffe0;
+  font-family: "bit", sans-serif;
+  font-size: clamp(1.7rem, 5vw, 3.5rem);
+  line-height: 1.2;
+  text-shadow: 3px 3px 0 #003b00, 0 0 22px rgba(0, 255, 65, 0.18);
+}
+
+.pixel-carousel {
+  width: min(1050px, 100%);
+  margin: 0 auto;
+  border: 1px solid rgba(0, 255, 65, 0.48);
+  background: #050906;
+  box-shadow: 5px 5px 0 rgba(0, 91, 20, 0.75), 10px 10px 0 rgba(0, 0, 0, 0.45);
+}
+
+.pixel-carousel-stage {
+  position: relative;
+  min-height: clamp(300px, 49vw, 530px);
+  overflow: hidden;
+  background: #08110e;
+}
+
+.pixel-carousel-image,
+.pixel-carousel-shade {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+}
+
+.pixel-carousel-image {
+  object-fit: cover;
+  object-position: center;
+  image-rendering: pixelated;
+}
+
+.pixel-carousel-shade {
+  background:
+    linear-gradient(90deg, rgba(3, 9, 6, 0.92), rgba(3, 9, 6, 0.55) 42%, rgba(3, 9, 6, 0.05) 78%),
+    linear-gradient(0deg, rgba(3, 9, 6, 0.55), transparent 45%);
+}
+
+.pixel-carousel-scanline {
+  position: absolute;
+  z-index: 1;
+  top: -20%;
+  right: 0;
+  left: 0;
+  height: 20%;
+  background: linear-gradient(transparent, rgba(0, 255, 65, 0.28), rgba(0, 255, 255, 0.12), transparent);
+  mix-blend-mode: screen;
+  opacity: 0;
+  pointer-events: none;
+}
+
+.pixel-carousel-copy {
+  position: absolute;
+  z-index: 2;
+  top: 50%;
+  left: clamp(1.25rem, 6vw, 4.5rem);
+  width: min(390px, calc(100% - 2.5rem));
+  transform: translateY(-50%);
+}
+
+.pixel-carousel-world {
+  margin-bottom: 0.85rem;
+  color: #00ff41;
+  font-family: "bit", sans-serif;
+  font-size: 0.7rem;
+  letter-spacing: 0.18em;
+}
+
+.pixel-carousel-copy h3 {
+  color: #effff2;
+  font-family: "bit", sans-serif;
+  font-size: clamp(1.8rem, 5vw, 3.8rem);
+  line-height: 1.12;
+  perspective: 700px;
+  text-shadow: 4px 4px 0 #003b00, 0 0 20px rgba(0, 255, 65, 0.3);
+}
+
+.pixel-carousel-title-letter {
+  display: inline-block;
+}
+
+.pixel-carousel-description {
+  max-width: 330px;
+  margin-top: 1rem;
+  color: #c2d0c6;
+  font-family: "MyFont", sans-serif;
+  font-size: clamp(1rem, 1.8vw, 1.2rem);
+  line-height: 1.65;
+}
+
+.pixel-carousel-controls {
+  position: absolute;
+  z-index: 3;
+  right: clamp(1rem, 3vw, 2rem);
+  bottom: clamp(1rem, 3vw, 2rem);
+  display: flex;
+  gap: 0.55rem;
+}
+
+.pixel-carousel-controls button {
+  display: grid;
+  width: 44px;
+  height: 44px;
+  border: 1px solid rgba(0, 255, 65, 0.7);
+  color: #d7ffe0;
+  background: rgba(3, 10, 6, 0.82);
+  font: 1.15rem "bit", sans-serif;
+  cursor: pointer;
+  place-items: center;
+  transition: color 160ms ease, border-color 160ms ease, background 160ms ease;
+}
+
+.pixel-carousel-controls button:hover {
+  border-color: #00ffff;
+  color: #00ffff;
+  background: rgba(0, 30, 30, 0.9);
+}
+
+.pixel-carousel-controls button:focus-visible,
+.pixel-carousel-indicators button:focus-visible {
+  outline: 2px solid #00ffff;
+  outline-offset: 3px;
+}
+
+.pixel-carousel-footer {
+  display: flex;
+  min-height: 54px;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  padding: 0.7rem 1rem;
+  border-top: 1px solid rgba(0, 255, 65, 0.25);
+  color: #829889;
+  font-family: "bit", sans-serif;
+  font-size: 0.62rem;
+  letter-spacing: 0.1em;
+}
+
+.pixel-carousel-indicators {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.pixel-carousel-indicators button {
+  width: 22px;
+  height: 5px;
+  padding: 0;
+  border: 0;
+  background: rgba(143, 163, 150, 0.35);
+  cursor: pointer;
+}
+
+.pixel-carousel-indicators button.is-active {
+  background: #00ff41;
+  box-shadow: 0 0 10px rgba(0, 255, 65, 0.55);
+}
+
+@media (max-width: 600px) {
+  .pixel-carousel-section {
+    padding-right: 1rem;
+    padding-left: 1rem;
+  }
+
+  .pixel-carousel-stage {
+    min-height: 420px;
+  }
+
+  .pixel-carousel-image {
+    object-position: 58% center;
+  }
+
+  .pixel-carousel-shade {
+    background:
+      linear-gradient(90deg, rgba(3, 9, 6, 0.84), rgba(3, 9, 6, 0.33)),
+      linear-gradient(0deg, rgba(3, 9, 6, 0.75), transparent 65%);
+  }
+
+  .pixel-carousel-copy {
+    top: 42%;
+  }
+
+  .pixel-carousel-footer {
+    padding-right: 0.7rem;
+    padding-left: 0.7rem;
+    font-size: 0.53rem;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .pixel-carousel-controls button {
+    transition: none;
+  }
+}

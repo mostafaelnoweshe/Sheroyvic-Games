@@ -1,0 +1,39 @@
+/* الحاوية اللي بتغطي الشاشة كلها */
+.loader-container {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100vw;
+  height: 100vh;
+  background-color: #050505; /* أسود غامق جداً */
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  z-index: 99999; /* رقم عالي جداً عشان يغطي على النافبار وأي حاجة تانية */
+}
+
+/* كلمة Loading */
+.loader-text {
+  font-family: 'bit', sans-serif;
+  font-size: 3rem;
+  color: #00ff41; /* الأخضر السيبر بتاعنا */
+  margin-bottom: 20px;
+  text-shadow: 0 0 10px rgba(0, 255, 65, 0.5);
+  letter-spacing: 5px;
+}
+
+/* الإطار بتاع شريط التحميل */
+.loading-bar-container {
+  width: 300px;
+  height: 20px;
+  border: 4px solid #00ff41;
+  padding: 4px; /* مسافة بين الإطار والشريط الداخلي */
+}
+
+/* شريط التحميل نفسه اللي بيكبر */
+.loading-bar {
+  height: 100%;
+  background-color: #00ff41;
+  box-shadow: 0 0 10px rgba(0, 255, 65, 0.8);
+}

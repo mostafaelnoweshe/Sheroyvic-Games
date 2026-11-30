@@ -1,0 +1,155 @@
+.neon-space-shooter {
+  width: 100%;
+  margin-top: 2rem;
+  font-family: "bit", sans-serif;
+}
+
+.neon-space-hud {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  margin-bottom: 0.75rem;
+  color: #aebdb2;
+  font-size: clamp(0.6rem, 1.6vw, 0.8rem);
+  letter-spacing: 0.07em;
+  text-transform: uppercase;
+}
+
+.neon-space-hud p {
+  margin: 0;
+}
+
+.neon-space-hud strong {
+  margin-left: 0.35rem;
+  color: #00ffff;
+  font-family: 'Times New Roman', Times, serif;
+}
+
+.neon-space-board {
+  position: relative;
+  overflow: hidden;
+  border: 1px solid rgba(0, 217, 255, 0.6);
+  background: #03080d;
+  box-shadow: 0 0 28px rgba(0, 217, 255, 0.12), 5px 5px 0 rgba(0, 65, 91, 0.7);
+}
+
+.neon-space-canvas {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 8 / 5;
+}
+
+.neon-space-overlay {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+  gap: 0.7rem;
+  padding: 1rem;
+  color: #effff5;
+  background: rgba(3, 8, 12, 0.78);
+  text-align: center;
+  pointer-events: none;
+}
+
+.neon-space-overlay strong {
+  color: #00ffff;
+  font-size: clamp(1rem, 3vw, 1.65rem);
+  text-shadow: 0 0 16px rgba(0, 217, 255, 0.55);
+}
+
+.neon-space-overlay span {
+  color: #b6c7ba;
+  font-family: "MyFont", sans-serif;
+  font-size: clamp(0.75rem, 2vw, 1rem);
+}
+
+.neon-space-controls {
+  display: flex;
+  justify-content: center;
+  gap: 0.65rem;
+  margin-top: 1rem;
+  touch-action: none;
+}
+
+.neon-space-controls button {
+  min-width: 58px;
+  min-height: 48px;
+  padding: 0.5rem 0.8rem;
+  border: 1px solid rgba(0, 217, 255, 0.65);
+  color: #00ffff;
+  background: #07110c;
+  font-family: "bit", sans-serif;
+  font-size: 1.1rem;
+  cursor: pointer;
+  touch-action: none;
+  user-select: none;
+}
+
+.neon-space-controls .neon-space-fire {
+  min-width: 88px;
+  color: #051009;
+  background: #00ffff;
+  font-size: 0.7rem;
+}
+
+.neon-space-controls button:hover {
+  border-color: #00ff75;
+  color: #00ff75;
+  background: #07110c;
+}
+
+.neon-space-controls button:focus-visible,
+.neon-space-actions button:focus-visible {
+  outline: 2px solid #00ffff;
+  outline-offset: 3px;
+}
+
+.neon-space-actions {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  margin-top: 1rem;
+}
+
+.neon-space-actions button {
+  min-height: 44px;
+  padding: 0.7rem 1rem;
+  border: 1px solid #00ff75;
+  color: #051009;
+  background: #00ff75;
+  font-family: "bit", sans-serif;
+  font-size: 0.7rem;
+  text-transform: uppercase;
+  cursor: pointer;
+}
+
+.neon-space-actions button:hover {
+  border-color: #00ffff;
+  color: #00ffff;
+  background: #07110c;
+}
+
+.neon-space-actions p {
+  margin: 0;
+  color: #aebdb2;
+  font-family: "MyFont", sans-serif;
+  font-size: 0.95rem;
+  text-align: right;
+}
+
+@media (max-width: 560px) {
+  .neon-space-actions {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .neon-space-actions p {
+    text-align: left;
+  }
+}

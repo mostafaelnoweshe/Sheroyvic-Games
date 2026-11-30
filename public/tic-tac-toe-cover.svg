@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450">
+  <defs>
+    <linearGradient id="background" x2="0" y2="1">
+      <stop stop-color="#10241a"/>
+      <stop offset="1" stop-color="#030806"/>
+    </linearGradient>
+    <filter id="glow">
+      <feGaussianBlur stdDeviation="7" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+  <rect width="800" height="450" fill="url(#background)"/>
+  <path d="M0 360h800M0 400h800M80 0v450M160 0v450M240 0v450M320 0v450M400 0v450M480 0v450M560 0v450M640 0v450M720 0v450" stroke="#00ff75" stroke-opacity=".08"/>
+  <g stroke="#00ff75" stroke-opacity=".65" stroke-width="5">
+    <path d="M315 93v214M385 93v214M244 164h212M244 236h212"/>
+  </g>
+  <g fill="none" stroke="#00ffff" stroke-width="13" filter="url(#glow)">
+    <circle cx="279" cy="128" r="20"/>
+    <circle cx="421" cy="200" r="20"/>
+    <circle cx="279" cy="272" r="20"/>
+    <path d="m370 113 30 30m0-30-30 30m-110 43 38 38m0-38-38 38m110 20 30 30m0-30-30 30"/>
+  </g>
+  <text x="400" y="390" fill="#d7fff1" font-family="monospace" font-size="30" font-weight="bold" letter-spacing="8" text-anchor="middle">TIC TAC TOE</text>
+</svg>

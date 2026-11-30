@@ -1,0 +1,154 @@
+.xo-game {
+  display: flex;
+  align-items: center;
+  flex-direction: column;
+  margin-top: 2rem;
+  font-family: "bit", sans-serif;
+}
+
+.xo-scoreboard {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: clamp(1.25rem, 7vw, 4rem);
+  width: 100%;
+  margin-bottom: 0.75rem;
+}
+
+.xo-scoreboard p {
+  display: flex;
+  align-items: center;
+  gap: 0.7rem;
+  margin: 0;
+  color: #8fa398;
+  font-size: 0.8rem;
+}
+
+.xo-scoreboard p:first-child span,
+.xo-cell-x {
+  color: #00ffff;
+}
+
+.xo-scoreboard p:last-child span,
+.xo-cell-o {
+  color: #00ff75;
+}
+
+.xo-scoreboard p.is-current-player {
+  color: #effff5;
+  text-shadow: 0 0 12px rgba(0, 255, 117, 0.45);
+}
+
+.xo-scoreboard strong {
+  color: #effff5;
+  font-size: 1.15rem;
+  font-family:'Times New Roman', Times, serif;
+}
+
+.xo-score-divider {
+  color: #597065;
+  font-size: 0.65rem;
+}
+
+.xo-status {
+  min-height: 1.5rem;
+  margin: 0 0 1rem;
+  color: #00ff75;
+  font-size: 0.9rem;
+  text-align: center;
+}
+
+.xo-board {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  grid-template-rows: repeat(3, minmax(0, 1fr));
+  gap: clamp(0.45rem, 1.5vw, 0.75rem);
+  width: min(100%, 430px);
+  aspect-ratio: 1;
+}
+
+.xo-cell {
+  display: grid;
+  min-width: 0;
+  min-height: 0;
+  place-items: center;
+  padding: 0;
+  border: 1px solid rgba(0, 255, 117, 0.45);
+  color: #effff5;
+  background:
+    linear-gradient(rgba(0, 255, 117, 0.045), rgba(0, 255, 117, 0.015)),
+    #07100b;
+  box-shadow: inset 0 0 18px rgba(0, 255, 117, 0.035);
+  font-family: "bit", sans-serif;
+  font-size: clamp(2.5rem, 12vw, 5.5rem);
+  line-height: 1;
+  cursor: pointer;
+  transition: border-color 150ms ease, background-color 150ms ease, transform 150ms steps(2);
+}
+
+.xo-cell:not(:disabled):hover {
+  border-color: #00ffff;
+  background-color: rgba(0, 255, 255, 0.12);
+  transform: translateY(-2px);
+}
+
+.xo-cell:disabled {
+  cursor: default;
+}
+
+.xo-cell-winner {
+  border-color: #00ff75;
+  background: rgba(0, 255, 117, 0.16);
+  box-shadow: inset 0 0 24px rgba(0, 255, 117, 0.16), 0 0 16px rgba(0, 255, 117, 0.2);
+}
+
+.xo-cell:focus-visible,
+.xo-actions button:focus-visible {
+  outline: 2px solid #00ffff;
+  outline-offset: 3px;
+}
+
+.xo-actions {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 0.75rem;
+  margin-top: 1.25rem;
+}
+
+.xo-actions button {
+  min-height: 44px;
+  padding: 0.7rem 1rem;
+  border: 1px solid #00ff75;
+  color: #051009;
+  background: #00ff75;
+  font-family: "bit", sans-serif;
+  font-size: 0.7rem;
+  text-transform: uppercase;
+  cursor: pointer;
+}
+
+.xo-actions button:hover {
+  border-color: #00ffff;
+  color: #00ffff;
+  background: #07110c;
+}
+
+.xo-actions .xo-reset-button {
+  color: #00ff75;
+  background: transparent;
+}
+
+.xo-instructions {
+  margin: 1rem 0 0;
+  color: #aebdb2;
+  font-family: "MyFont", sans-serif;
+  font-size: 0.95rem;
+  text-align: center;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .xo-cell {
+    transition: none;
+  }
+}

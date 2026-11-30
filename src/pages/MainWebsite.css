@@ -1,0 +1,24 @@
+html:has(.main-website),
+body:has(.main-website),
+html:has(.roadmap-page),
+body:has(.roadmap-page),
+html:has(.developer-page),
+body:has(.developer-page) {
+  scrollbar-width: none;
+}
+
+html:has(.main-website)::-webkit-scrollbar,
+body:has(.main-website)::-webkit-scrollbar,
+html:has(.roadmap-page)::-webkit-scrollbar,
+body:has(.roadmap-page)::-webkit-scrollbar,
+html:has(.developer-page)::-webkit-scrollbar,
+body:has(.developer-page)::-webkit-scrollbar {
+  display: none;
+}
+
+.main-website {
+  min-height: 100vh;
+  overflow: hidden;
+  color: #f1fff4;
+  background: #070b08;
+}

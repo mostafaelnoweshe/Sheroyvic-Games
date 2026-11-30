@@ -1,0 +1,143 @@
+.neon-pong {
+  width: 100%;
+  margin-top: 2rem;
+  font-family: "bit", sans-serif;
+}
+
+.neon-pong-score {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: clamp(1.5rem, 8vw, 5rem);
+  margin-bottom: 0.8rem;
+  color: #60766a;
+  font-size: 0.7rem;
+}
+
+.neon-pong-score p {
+  display: flex;
+  align-items: center;
+  gap: 0.7rem;
+  margin: 0;
+  color: #aebdb2;
+  text-transform: uppercase;
+}
+
+.neon-pong-score p:first-child strong {
+  color: #00ff75;
+  font-family: 'Times New Roman', Times, serif;
+}
+
+.neon-pong-score p:last-child strong {
+  color: #ff4f8b;
+  font-family: 'Times New Roman', Times, serif;
+}
+
+.neon-pong-score strong {
+  font-size: 1.4rem;
+  font-family: 'Times New Roman', Times, serif;
+}
+
+.neon-pong-board {
+  position: relative;
+  overflow: hidden;
+  border: 1px solid rgba(0, 217, 255, 0.6);
+  background: #03080d;
+  box-shadow: 0 0 28px rgba(0, 217, 255, 0.12), 5px 5px 0 rgba(0, 65, 91, 0.7);
+}
+
+.neon-pong-canvas {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 8 / 5;
+}
+
+.neon-pong-overlay {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+  gap: 0.7rem;
+  padding: 1rem;
+  color: #effff5;
+  background: rgba(3, 8, 12, 0.78);
+  text-align: center;
+  pointer-events: none;
+}
+
+.neon-pong-overlay strong {
+  color: #00ffff;
+  font-size: clamp(1rem, 3vw, 1.65rem);
+  text-shadow: 0 0 16px rgba(0, 217, 255, 0.55);
+}
+
+.neon-pong-overlay span {
+  color: #b6c7ba;
+  font-family: "MyFont", sans-serif;
+  font-size: clamp(0.75rem, 2vw, 1rem);
+}
+
+.neon-pong-controls {
+  display: flex;
+  justify-content: center;
+  gap: 0.75rem;
+  margin-top: 1rem;
+  touch-action: none;
+}
+
+.neon-pong-controls button,
+.neon-pong-actions button {
+  min-width: 62px;
+  min-height: 46px;
+  padding: 0.65rem 1rem;
+  border: 1px solid #00ffff;
+  color: #06100d;
+  background: #00ffff;
+  font-family: "bit", sans-serif;
+  font-size: 0.8rem;
+  cursor: pointer;
+  touch-action: none;
+  user-select: none;
+}
+
+.neon-pong-controls button:hover,
+.neon-pong-actions button:hover {
+  color: #00ffff;
+  background: #07110c;
+}
+
+.neon-pong-controls button:focus-visible,
+.neon-pong-actions button:focus-visible {
+  outline: 2px solid #00ff75;
+  outline-offset: 3px;
+}
+
+.neon-pong-actions {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  margin-top: 1rem;
+}
+
+.neon-pong-actions p {
+  margin: 0;
+  color: #aebdb2;
+  font-family: "MyFont", sans-serif;
+  font-size: 0.95rem;
+  text-align: right;
+}
+
+@media (max-width: 560px) {
+  .neon-pong-actions {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .neon-pong-actions p {
+    text-align: left;
+  }
+}

@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450">
+  <defs>
+    <linearGradient id="sky" x2="0" y2="1">
+      <stop stop-color="#07151c"/>
+      <stop offset="1" stop-color="#10241a"/>
+    </linearGradient>
+    <filter id="glow">
+      <feGaussianBlur stdDeviation="7" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+  <rect width="800" height="450" fill="url(#sky)"/>
+  <g fill="#b7ffe3" opacity=".55">
+    <circle cx="92" cy="72" r="3"/><circle cx="218" cy="115" r="2"/><circle cx="359" cy="67" r="3"/>
+    <circle cx="548" cy="92" r="2"/><circle cx="689" cy="57" r="3"/><circle cx="733" cy="169" r="2"/>
+  </g>
+  <g fill="#006d3a" stroke="#00d86b" stroke-width="8">
+    <path d="M92 0h110v148H92zM92 214h110v167H92z"/>
+    <path d="M598 0h110v102H598zM598 168h110v213H598z"/>
+  </g>
+  <g fill="#00d86b">
+    <path d="M78 137h138v22H78zM78 214h138v22H78z"/>
+    <path d="M584 91h138v22H584zM584 168h138v22H584z"/>
+  </g>
+  <g transform="translate(395 190)" filter="url(#glow)">
+    <ellipse rx="39" ry="29" fill="#ffe45c"/>
+    <path d="M32-5 61 4 32 14z" fill="#ff9b50"/>
+    <circle cx="12" cy="-12" r="6" fill="#092015"/>
+  </g>
+  <path d="M0 386h800v64H0z" fill="#14281e"/>
+  <path d="M0 386h800" stroke="#00ff75" stroke-width="5"/>
+  <text x="400" y="431" fill="#d7fff1" font-family="monospace" font-size="26" font-weight="bold" letter-spacing="8" text-anchor="middle">NEON FLIGHT</text>
+</svg>

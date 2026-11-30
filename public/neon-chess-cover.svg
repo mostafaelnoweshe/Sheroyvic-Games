@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450">
+  <defs>
+    <linearGradient id="background" x2="0" y2="1">
+      <stop stop-color="#10241a"/>
+      <stop offset="1" stop-color="#030806"/>
+    </linearGradient>
+    <filter id="glow">
+      <feGaussianBlur stdDeviation="7" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+  <rect width="800" height="450" fill="url(#background)"/>
+  <g transform="translate(220 62)" stroke="#00ff75" stroke-width="3">
+    <path fill="#a8c5a6" d="M0 0h90v90H0zM180 0h90v90h-90zM360 0h90v90h-90zM90 90h90v90H90zM270 90h90v90h-90zM0 180h90v90H0zM180 180h90v90h-90zM360 180h90v90h-90z"/>
+    <path fill="#376149" d="M90 0h90v90H90zM270 0h90v90h-90zM0 90h90v90H0zM180 90h90v90h-90zM360 90h90v90h-90zM90 180h90v90H90zM270 180h90v90h-90z"/>
+  </g>
+  <g font-family="serif" font-size="78" text-anchor="middle" filter="url(#glow)">
+    <text x="355" y="165" fill="#f7fff0">♔</text>
+    <text x="535" y="255" fill="#07110c">♞</text>
+    <text x="445" y="345" fill="#f7fff0">♕</text>
+  </g>
+  <text x="400" y="410" fill="#d7fff1" font-family="monospace" font-size="28" font-weight="bold" letter-spacing="8" text-anchor="middle">NEON CHESS</text>
+</svg>

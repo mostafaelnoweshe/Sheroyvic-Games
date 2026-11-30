@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450">
+  <defs>
+    <linearGradient id="space" x2="0" y2="1">
+      <stop stop-color="#06121e"/>
+      <stop offset="1" stop-color="#03070b"/>
+    </linearGradient>
+    <filter id="glow">
+      <feGaussianBlur stdDeviation="7" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+  <rect width="800" height="450" fill="url(#space)"/>
+  <g fill="#c9ffe3">
+    <circle cx="92" cy="72" r="3"/><circle cx="218" cy="115" r="2"/><circle cx="359" cy="67" r="3"/>
+    <circle cx="548" cy="92" r="2"/><circle cx="689" cy="57" r="3"/><circle cx="733" cy="169" r="2"/>
+  </g>
+  <g fill="#ff4f8b" stroke="#ffe0ec" stroke-width="3" filter="url(#glow)">
+    <path d="M181 132h48v28h-48zM300 176h48v28h-48zM502 121h48v28h-48zM619 183h48v28h-48z"/>
+  </g>
+  <g fill="#00d9ff">
+    <rect x="204" y="215" width="7" height="28"/><rect x="323" y="259" width="7" height="28"/>
+    <rect x="525" y="204" width="7" height="28"/><rect x="642" y="266" width="7" height="28"/>
+  </g>
+  <path d="m400 265 52 92-35-15-17 13-17-13-35 15z" fill="#00ff75" filter="url(#glow)"/>
+  <path d="m400 302 12 35h-24z" fill="#d7fff1"/>
+  <text x="400" y="420" fill="#d7fff1" font-family="monospace" font-size="29" font-weight="bold" letter-spacing="8" text-anchor="middle">NEON SPACE</text>
+</svg>
